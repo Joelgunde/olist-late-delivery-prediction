@@ -1,0 +1,68 @@
+{
+  "groups": {
+    "order": [
+      "n_items",
+      "n_sellers",
+      "n_products",
+      "price_sum",
+      "freight_sum",
+      "freight_ratio",
+      "weight_g_sum",
+      "volume_cm3_sum",
+      "primary_category_grouped"
+    ],
+    "calendar": [
+      "approval_hour",
+      "approval_dow",
+      "approval_month",
+      "approval_is_weekend",
+      "purchase_to_approval_h"
+    ],
+    "promise": [
+      "promised_days",
+      "promised_days_from_purchase"
+    ],
+    "geography": [
+      "customer_state",
+      "seller_state",
+      "same_state",
+      "distance_km"
+    ],
+    "seller_history": [
+      "seller_prior_orders",
+      "seller_prior_late_rate",
+      "seller_orders_90d",
+      "seller_late_rate_90d",
+      "seller_is_new"
+    ]
+  },
+  "categorical": [
+    "primary_category_grouped",
+    "customer_state",
+    "seller_state"
+  ],
+  "numeric": [
+    "n_items",
+    "n_sellers",
+    "n_products",
+    "price_sum",
+    "freight_sum",
+    "freight_ratio",
+    "weight_g_sum",
+    "volume_cm3_sum",
+    "approval_hour",
+    "approval_dow",
+    "approval_month",
+    "approval_is_weekend",
+    "purchase_to_approval_h",
+    "promised_days",
+    "promised_days_from_purchase",
+    "same_state",
+    "distance_km",
+    "seller_prior_orders",
+    "seller_prior_late_rate",
+    "seller_orders_90d",
+    "seller_late_rate_90d",
+    "seller_is_new"
+  ]
+}

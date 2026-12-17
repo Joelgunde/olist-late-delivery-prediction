@@ -1,0 +1,7 @@
+specification,effect_on_score_stars,ci_low,ci_high,orders
+Raw difference (no controls),-2.019885086501246,-2.059161273602409,-1.980608899400083,95810
+"Controlled (price, freight, items, state, category, month)",-1.961434951000604,-2.0015224633547635,-1.9213474386464446,95810
+"Controlled, excluding reviews answered before delivery (a selection, see note)",-0.5476189848784059,-0.6104702941389945,-0.4847676756178173,91157
+"Controlled, test period only (May-Aug 2018)",-1.567555409396146,-1.6667688542502048,-1.468341964542087,25471
+"Controlled, timestamp definition of late",-1.6765600551370483,-1.71477449311153,-1.6383456171625665,95810
+"Controlled, probability of a 1-2 star review (percentage points)",52.01766846189445,50.79778618246572,53.23755074132318,95810
