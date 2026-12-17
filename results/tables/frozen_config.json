@@ -1,0 +1,113 @@
+{
+  "best_model": "Logistic Regression",
+  "best_params": {
+    "Logistic Regression": {
+      "C": 0.1
+    },
+    "Random Forest": {
+      "n_estimators": 400,
+      "min_samples_leaf": 50,
+      "max_features": "sqrt",
+      "max_depth": 6
+    },
+    "XGBoost": {
+      "subsample": 0.7,
+      "reg_lambda": 10.0,
+      "n_estimators": 200,
+      "min_child_weight": 5,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.9
+    }
+  },
+  "features": [
+    "n_items",
+    "n_sellers",
+    "n_products",
+    "price_sum",
+    "freight_sum",
+    "freight_ratio",
+    "weight_g_sum",
+    "volume_cm3_sum",
+    "primary_category_grouped",
+    "approval_hour",
+    "approval_dow",
+    "approval_month",
+    "approval_is_weekend",
+    "purchase_to_approval_h",
+    "promised_days",
+    "promised_days_from_purchase",
+    "customer_state",
+    "seller_state",
+    "same_state",
+    "distance_km",
+    "seller_prior_orders",
+    "seller_prior_late_rate",
+    "seller_orders_90d",
+    "seller_late_rate_90d",
+    "seller_is_new"
+  ],
+  "categorical": [
+    "primary_category_grouped",
+    "customer_state",
+    "seller_state"
+  ],
+  "numeric": [
+    "n_items",
+    "n_sellers",
+    "n_products",
+    "price_sum",
+    "freight_sum",
+    "freight_ratio",
+    "weight_g_sum",
+    "volume_cm3_sum",
+    "approval_hour",
+    "approval_dow",
+    "approval_month",
+    "approval_is_weekend",
+    "purchase_to_approval_h",
+    "promised_days",
+    "promised_days_from_purchase",
+    "same_state",
+    "distance_km",
+    "seller_prior_orders",
+    "seller_prior_late_rate",
+    "seller_orders_90d",
+    "seller_late_rate_90d",
+    "seller_is_new"
+  ],
+  "precision_grid": [
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+  ],
+  "budgets": [
+    0.02,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "thresholds_precision": {
+    "0.15": 0.035000571807610535,
+    "0.20": 0.05723117336752218,
+    "0.25": 0.08010634263495006,
+    "0.30": 0.11182891052429761,
+    "0.35": 0.15794993169352145
+  },
+  "thresholds_budget": {
+    "2": 0.18499009940700678,
+    "5": 0.13725665739953752,
+    "10": 0.10325671052271373,
+    "20": 0.07352405786693071
+  },
+  "validation_pr_auc": {
+    "Random (prevalence)": 0.10837094939263826,
+    "Seller track record only": 0.11523440065793472,
+    "Logistic Regression": 0.23048721685235804,
+    "Random Forest": 0.19815911127011113,
+    "XGBoost": 0.18562249408774656
+  },
+  "seed": 42
+}
