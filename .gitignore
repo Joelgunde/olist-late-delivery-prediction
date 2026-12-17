@@ -1,0 +1,14 @@
+# raw data and large processed files (recreated by the notebooks)
+Data/raw/
+*.csv.zip
+processed/
+*.parquet
+*.pkl
+*.joblib
+ 
+# Python and Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+ 
